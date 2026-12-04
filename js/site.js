@@ -21,7 +21,7 @@
 
   var chip = document.getElementById("agentChip");
   if (chip && agent) {
-    chip.textContent = "Your Helpful AV agent: " + agent;
+    chip.textContent = "Your App Stream Prints agent: " + agent;
     chip.style.display = "block";
   }
   var oa = document.getElementById("orderAgent");
